@@ -90,7 +90,7 @@
 
     <g class="floatShape">
       <rect x="936" y="46" width="200" height="44" rx="10" fill="#FFE500" stroke="#080808" stroke-width="2.5"/>
-      <text x="1036" y="74" text-anchor="middle" font-family="ui-monospace, monospace" font-weight="800" font-size="16" fill="#080808">SIH 2026 • RANK #1</text>
+      <text x="1036" y="74" text-anchor="middle" font-family="ui-monospace, monospace" font-weight="800" font-size="16" fill="#080808">FULL-STACK • AI</text>
     </g>
 
     <text x="64" y="136" class="title">Hi, I'm <tspan class="accent">Hemant Gupta</tspan></text>
@@ -101,7 +101,7 @@
 
     <g clip-path="url(#tickerClip)">
       <text x="292" y="196" class="ticker line1">Full-Stack &amp; AI Systems Developer (Next.js · FastAPI · TS)</text>
-      <text x="292" y="196" class="ticker line2">SIH 2026 Rank #1 / 50 Teams — RoboSim &amp; ActionGuard</text>
+      <text x="292" y="196" class="ticker line2">AI Robotics &amp; ActionGuard — FastAPI + MuJoCo WASM (82 Tests)</text>
       <text x="292" y="196" class="ticker line3">40+ API Routes • SHA-256 Trails • Offline SQLCipher EMR</text>
     </g>
 
