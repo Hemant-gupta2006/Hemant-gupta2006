@@ -1,16 +1,13 @@
 <!-- =========================================================
-     ANIMATED WAVING HERO HEADER (capsule-render)
+     CUSTOM ANIMATED HERO BANNER (./assets/hero.svg)
      ========================================================= -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,45:1e293b,80:3d77ff,100:ff5575&height=210&section=header&text=Hemant%20Gupta&fontSize=54&fontColor=FFE500&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%26%20AI%20Systems%20Developer%20%E2%80%A2%20SIH%202026%20Rank%20%231&descAlignY=62&descColor=F8FAFC" alt="Hemant Gupta — Full-Stack & AI Systems Developer" />
-
-<!-- ANIMATED TYPING SUBHEADER (readme-typing-svg) -->
 <a href="https://hemantbuilds.vercel.app/" target="_blank">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=3200&pause=1000&color=3D77FF&center=true&vCenter=true&multiline=false&width=720&lines=Full-Stack+%26+AI+Systems+Developer+%40+TCET+Mumbai+(9.36+CGPA);40%2B+API+Routes+%E2%80%A2+SHA-256+Audit+Trails+%E2%80%A2+Offline+SQLCipher;Open+for+Software+Engineering+%26+AI+Internships" alt="Typing headline" />
+  <img width="100%" src="./assets/hero.svg" alt="Hemant Gupta — Full-Stack & AI Systems Developer" />
 </a>
 
-<br />
+<br /><br />
 
 <!-- ACTION PILLS & PROFILE VIEWS -->
 <a href="https://hemantbuilds.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Live_Portfolio-hemantbuilds.vercel.app-080808?style=for-the-badge&logo=vercel&logoColor=FFE500" alt="Portfolio" /></a>
@@ -41,7 +38,7 @@
       <h3>🧑‍💻 About Me — Quick Recruiter Brief</h3>
       <ul>
         <li>🎓 <b>Education:</b> B.Tech. AI & ML @ <b>TCET, Mumbai</b> (<code>2024–2028</code>) · <b>CGPA 9.36 / 10</b></li>
-        <li>🥇 <b>Highlight:</b> <b>Rank #1 of 50 Teams</b> — Smart India Hackathon 2026 (TCET AI & ML Round)</li>
+        <li>🚀 <b>Engineering Scale:</b> Shipped <b>40+ API routes</b>, <b>82+ pytest tests</b> &amp; <b>42 Vitest specs</b> across production web, AI &amp; mobile systems</li>
         <li>🧠 <b>Focus Areas:</b> Safety-guarded AI agents, high-throughput Next.js/FastAPI backends, SHA-256 audit integrity & offline-first mobile security</li>
         <li>💼 <b>Looking For:</b> <b>SWE & AI Engineering Internships</b> (Mumbai · Remote · Open to Relocate)</li>
       </ul>
@@ -87,13 +84,13 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🤖 RoboSim & ActionGuard (SIH 2026 #1)</h3>
+      <h3 align="center">🤖 RoboSim & ActionGuard (SIH 2026)</h3>
       <a href="https://hemantbuilds.vercel.app/projects/robosim-actionguard" target="_blank">
         <img src="https://hemantbuilds.vercel.app/Project%20Images/SIH%20Robotics.png" width="100%" alt="RoboSim ActionGuard" />
       </a>
       <p align="center">
         <a href="https://hemantbuilds.vercel.app/projects/robosim-actionguard"><img src="https://img.shields.io/badge/Case_Study-080808?style=flat-square&logo=vercel&logoColor=FFE500" alt="Case Study" /></a>
-        <img src="https://img.shields.io/badge/SIH_2026-Rank_%231_%2F_50-FFE500?style=flat-square" alt="SIH Rank 1" />
+        <img src="https://img.shields.io/badge/SIH_2026-Team_of_6-FFE500?style=flat-square" alt="SIH 2026" />
         <img src="https://img.shields.io/badge/Tests-82_Pytest-10CD00?style=flat-square" alt="82 Pytest" />
       </p>
       <p><b>Safety-Guarded LLM Robotics Planner:</b> Converts natural-language goals into <b>MuJoCo WASM</b> trajectories via FastAPI + Groq LLM gated by dual Python/TS <b>ActionGuard</b> checks (<b>45 N cap</b>, e-stop lock, <code>&le;0.02 rad</code>).</p>
@@ -153,7 +150,7 @@
 
 | Milestone | Highlight |
 | :--- | :--- |
-| 🥇 **Smart India Hackathon (SIH) 2026** | **Rank #1 / 50 Teams** (TCET AI & ML Department Round) — Engineered AI manager agent, ActionGuard safety layer, MuJoCo WASM dispatcher & 82 pytest tests |
+| 🤖 **Smart India Hackathon (SIH) 2026** | Built AI manager agent, dual-layer ActionGuard safety gate, MuJoCo WASM dispatcher & 82 pytest tests with a 6-person team |
 | 📸 **Pixels to Products · Cloudinary AI Hackathon** *(Oct 2026)* | Shipped **RentalMove** (Track 3) — Vision damage classification + SHA-256 inspection ledger |
 | 🌍 **Bit N Build '26 International Hackathon** | Competed as **Team Dot Coder** (organized by GDG on Campus Fr. CRCE) |
 | 🧪 **Entity Resolution Challenge** *(2026)* | Built ML deduplication & record-linkage pipeline optimized for precision-weighted **F0.5** |
@@ -178,7 +175,9 @@
 
 </div>
 
----
+<br />
+
+<!-- ANIMATED CONTRIBUTION SNAKE (Platane/snk) -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hemant-gupta2006/Hemant-gupta2006/output/github-contribution-grid-snake-dark.svg" />
@@ -187,9 +186,13 @@
   </picture>
 </div>
 
-<!-- ANIMATED WAVING FOOTER (capsule-render) -->
+<br />
+
+<!-- CUSTOM ANIMATED FOOTER WAVE (./assets/footer.svg) -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,45:1e293b,80:3d77ff,100:ff5575&height=120&section=footer&text=Let%27s%20Build%20Something%20Reliable&fontSize=24&fontColor=FFE500&animation=twinkling&fontAlignY=68" alt="Footer Wave" />
+<a href="https://hemantbuilds.vercel.app/#contact" target="_blank">
+  <img width="100%" src="./assets/footer.svg" alt="Let's Build Something Reliable" />
+</a>
 
 </div>
