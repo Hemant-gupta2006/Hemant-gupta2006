@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080808"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3D77FF" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FF5575" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFE500" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#3D77FF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#10CD00" stop-opacity="0.25"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#94A3B8" opacity="0.18"/>
+    </pattern>
+    <clipPath id="tickerClip">
+      <rect x="285" y="166" width="840" height="46" rx="6"/>
+    </clipPath>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="300" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .title { font: 800 54px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #FFFFFF; letter-spacing: -1px; }
+    .accent { fill: #FFE500; }
+    .badge { font: 700 13px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #E2E8F0; letter-spacing: 0.7px; }
+    .prompt { font: 700 20px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #10CD00; }
+    .ticker { font: 600 20px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #E2E8F0; }
+    .dotPulse { animation: pulse 1.8s ease-in-out infinite; transform-origin: 84px 56px; }
+    .cursorBlink { animation: blink 1s steps(1) infinite; }
+    .line1 { animation: rot1 12s ease-in-out infinite; }
+    .line2 { animation: rot2 12s ease-in-out infinite; }
+    .line3 { animation: rot3 12s ease-in-out infinite; }
+    .floatShape { animation: floatY 4.5s ease-in-out infinite; }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(1.25); }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+    @keyframes rot1 {
+      0%, 28% { opacity: 1; transform: translateY(0px); }
+      33%, 95% { opacity: 0; transform: translateY(-18px); }
+      100% { opacity: 1; transform: translateY(0px); }
+    }
+    @keyframes rot2 {
+      0%, 30% { opacity: 0; transform: translateY(18px); }
+      35%, 61% { opacity: 1; transform: translateY(0px); }
+      66%, 100% { opacity: 0; transform: translateY(-18px); }
+    }
+    @keyframes rot3 {
+      0%, 63% { opacity: 0; transform: translateY(18px); }
+      68%, 94% { opacity: 1; transform: translateY(0px); }
+      99%, 100% { opacity: 0; transform: translateY(-18px); }
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+
+    <path fill="url(#waveGrad1)">
+      <animate attributeName="d" dur="10s" repeatCount="indefinite"
+        values="M0,235 C220,195 420,275 640,235 C860,195 1040,265 1200,225 L1200,300 L0,300 Z;
+                M0,220 C240,270 460,190 700,245 C920,285 1060,205 1200,240 L1200,300 L0,300 Z;
+                M0,235 C220,195 420,275 640,235 C860,195 1040,265 1200,225 L1200,300 L0,300 Z"/>
+    </path>
+    <path fill="url(#waveGrad2)">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="M0,255 C280,285 480,220 760,255 C960,280 1090,230 1200,250 L1200,300 L0,300 Z;
+                M0,240 C260,215 520,285 780,240 C980,210 1100,270 1200,235 L1200,300 L0,300 Z;
+                M0,255 C280,285 480,220 760,255 C960,280 1090,230 1200,250 L1200,300 L0,300 Z"/>
+    </path>
+
+    <rect x="64" y="40" width="485" height="32" rx="16" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+    <circle cx="84" cy="56" r="5" fill="#10CD00" class="dotPulse"/>
+    <text x="100" y="61" class="badge">TCET MUMBAI · 9.36 CGPA · OPEN FOR INTERNSHIPS</text>
+
+    <g class="floatShape">
+      <rect x="936" y="46" width="200" height="44" rx="10" fill="#FFE500" stroke="#080808" stroke-width="2.5"/>
+      <text x="1036" y="74" text-anchor="middle" font-family="ui-monospace, monospace" font-weight="800" font-size="16" fill="#080808">SIH 2026 • RANK #1</text>
+    </g>
+
+    <text x="64" y="136" class="title">Hi, I'm <tspan class="accent">Hemant Gupta</tspan></text>
+
+    <rect x="64" y="166" width="1072" height="46" rx="10" fill="#020617" fill-opacity="0.72" stroke="#1E293B" stroke-width="1.5"/>
+    <text x="84" y="196" class="prompt">hemant@tcet:~$</text>
+    <rect x="272" y="180" width="9" height="20" fill="#FFE500" class="cursorBlink"/>
+
+    <g clip-path="url(#tickerClip)">
+      <text x="292" y="196" class="ticker line1">Full-Stack &amp; AI Systems Developer (Next.js · FastAPI · TS)</text>
+      <text x="292" y="196" class="ticker line2">SIH 2026 Rank #1 / 50 Teams — RoboSim &amp; ActionGuard</text>
+      <text x="292" y="196" class="ticker line3">40+ API Routes • SHA-256 Trails • Offline SQLCipher EMR</text>
+    </g>
+
+    <rect x="1.5" y="1.5" width="1197" height="297" rx="17" stroke="#334155" stroke-width="2" fill="none"/>
+  </g>
+</svg>
